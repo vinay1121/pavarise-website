@@ -84,7 +84,7 @@ export default function HomePage() {
           <div className="inline-flex items-center gap-2 bg-white border border-divider rounded-full px-4 py-1.5 mb-10 shadow-card">
             <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse-soft" />
             <span className="font-sans text-xs font-semibold text-slate tracking-wide">
-              BUDDI v1.1 — Phase 1–4 Active · Fully Offline
+              BUDDI v2.2 — Phase 1–4 Active · Fully Offline · Incorporated Nov 2026
             </span>
           </div>
 
@@ -124,7 +124,7 @@ export default function HomePage() {
           <div className="flex items-center justify-center gap-4">
             <div className="h-px w-16 bg-gold/40" />
             <span className="font-sans text-xs text-gold tracking-[0.25em] uppercase font-semibold">
-              Built by Brothers, Backed by Brilliance
+              Incorporated 3 November 2026 · CIN U62090AP2026PTC129237
             </span>
             <div className="h-px w-16 bg-gold/40" />
           </div>

@@ -44,7 +44,7 @@ export default function Navbar() {
                 PAVARISE ETHEREAL
               </div>
               <div className="font-sans text-gold text-[9px] tracking-[0.2em] uppercase leading-none mt-0.5">
-                Built by Brothers, Backed by Brilliance
+                Sovereign Cognitive Cybersecurity AI
               </div>
             </div>
           </Link>
