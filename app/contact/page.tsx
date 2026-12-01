@@ -194,10 +194,10 @@ export default function ContactPage() {
             <p className="font-sans text-sm text-slate">
               Prefer direct email?{' '}
               <a
-                href="mailto:team@pavarisethereal.com"
+                href="mailto:pavariseetherealpvtltd@gmail.com"
                 className="text-navy font-semibold hover:text-gold transition-colors"
               >
-                team@pavarisethereal.com
+                pavariseetherealpvtltd@gmail.com
               </a>
             </p>
           </div>

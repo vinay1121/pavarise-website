@@ -308,7 +308,7 @@ export default function CompanyPage() {
             <Link href="/contact" className="btn-gold gap-2">
               Request a Demo <ArrowRight size={16} />
             </Link>
-            <a href="mailto:team@pavarisethereal.com" className="btn-outline gap-2">
+            <a href="mailto:pavariseetherealpvtltd@gmail.com" className="btn-outline gap-2">
               Email the Team
             </a>
           </div>
