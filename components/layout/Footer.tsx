@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Image from 'next/image'
 
 const FOOTER_LINKS = {
   Product:   [
@@ -31,15 +32,19 @@ export default function Footer() {
           {/* Brand */}
           <div className="md:col-span-1">
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-full border-2 border-gold flex items-center justify-center shrink-0">
-                <span className="text-gold font-serif font-bold text-sm">PE</span>
-              </div>
+              <Image
+                src="/images/pavarise-emblem.png"
+                alt="Pavarise Ethereal"
+                width={44}
+                height={44}
+                className="shrink-0"
+              />
             </div>
             <div className="font-serif font-bold text-white text-sm tracking-widest uppercase mb-1">
               PAVARISE ETHEREAL
             </div>
             <div className="text-gold text-[9px] tracking-[0.2em] uppercase mb-4">
-              Built by Brothers, Backed by Brilliance
+              Sovereign Cognitive Cybersecurity AI
             </div>
             <p className="font-sans text-xs text-white/50 leading-relaxed">
               India's first sovereign cognitive cybersecurity AI.
@@ -74,7 +79,7 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="container-site py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
           <span className="font-sans text-xs text-white/40">
-            © 2026 Pavarise Ethereal Pvt Ltd · All rights reserved
+            © 2026 Pavarise Ethereal Private Limited · All rights reserved · CIN U62090AP2026PTC129237
           </span>
           <div className="flex gap-6">
             {['Privacy Policy', 'Terms of Use', 'Security'].map(item => (

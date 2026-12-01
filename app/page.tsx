@@ -84,7 +84,7 @@ export default function HomePage() {
           <div className="inline-flex items-center gap-2 bg-white border border-divider rounded-full px-4 py-1.5 mb-10 shadow-card">
             <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse-soft" />
             <span className="font-sans text-xs font-semibold text-slate tracking-wide">
-              BUDDI v2.2 — Phase 1–4 Active · Fully Offline · Incorporated Nov 2026
+              BUDDI v2.2 — Phase 1–4 Active · Fully Offline · pavarisethereal.com
             </span>
           </div>
 

@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 import { Menu, X } from 'lucide-react'
 
 const NAV_LINKS = [
@@ -33,12 +34,16 @@ export default function Navbar() {
       <div className="container-site">
         <nav className="flex items-center justify-between h-16 md:h-20">
 
-          {/* Logo — horizontal version */}
+          {/* Logo */}
           <Link href="/" className="flex items-center gap-3 group">
-            {/* Wolverine icon placeholder — replace with actual SVG/image */}
-            <div className="w-10 h-10 rounded-full border-2 border-gold flex items-center justify-center bg-navy shrink-0">
-              <span className="text-gold font-serif font-bold text-sm">PE</span>
-            </div>
+            <Image
+              src="/images/pavarise-emblem.png"
+              alt="Pavarise Ethereal"
+              width={44}
+              height={44}
+              className="shrink-0"
+              priority
+            />
             <div className="hidden sm:block">
               <div className="font-serif font-bold text-navy text-base tracking-widest uppercase leading-none">
                 PAVARISE ETHEREAL

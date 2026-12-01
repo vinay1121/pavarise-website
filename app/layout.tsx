@@ -7,11 +7,13 @@ export const metadata: Metadata = {
   title: 'PAVARISE ETHEREAL — Sovereign Cognitive Cybersecurity AI',
   description: "BUDDI is India's first fully offline cognitive cybersecurity AI. Predicts attacks before they happen. No cloud. No foreign data centres. 100% on your infrastructure.",
   keywords: ['cybersecurity AI India','offline SIEM','air-gapped cybersecurity','BUDDI','PAVARISE'],
+  metadataBase: new URL('https://pavarisethereal.com'),
   openGraph: {
     title: 'PAVARISE ETHEREAL — BUDDI',
     description: 'The Security AI That Cannot Be Turned Off by a Foreign Government',
     siteName: 'PAVARISE ETHEREAL',
     type: 'website',
+    url: 'https://pavarisethereal.com',
   },
 }
 

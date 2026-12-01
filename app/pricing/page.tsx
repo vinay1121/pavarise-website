@@ -9,44 +9,29 @@ export const metadata: Metadata = {
 
 const TIERS = [
   {
-    name: 'Community',
-    price: 'Free',
-    unit: '90-day pilot',
-    target: 'Startups & evaluation',
+    name: 'SMB',
+    price: '₹4.8L',
+    unit: 'per year',
+    target: 'Small businesses · 3 analysts · ≤100 endpoints',
     highlight: false,
     features: [
       'Home Dashboard',
       'Autonomous Mode (voice)',
-      'Help Centre',
       'Cognitive Telemetry',
-      'Up to 25 endpoints',
-      'Community support',
-    ],
-    cta: 'Request Pilot',
-    ctaNote: 'No payment required for pilot',
-  },
-  {
-    name: 'SMB',
-    price: '₹3–5L',
-    unit: 'per year',
-    target: 'Small businesses · ≤100 endpoints',
-    highlight: false,
-    features: [
-      'All Community features',
       'Cyber Operations (7 domains)',
       'Threat Intelligence',
       'MITRE ATT&CK kill-chain',
       'SIEM syslog connector',
-      'Cognitive Telemetry',
+      'Community support',
     ],
-    cta: 'Get Pricing',
-    ctaNote: 'Contact for exact quote',
+    cta: 'Request Pricing',
+    ctaNote: 'Flat annual license',
   },
   {
     name: 'Mid-Market',
-    price: '₹5–10L',
+    price: '₹12L',
     unit: 'per year',
-    target: 'Growing companies · ≤500 endpoints',
+    target: 'Growing companies · 10 analysts · ≤500 endpoints',
     highlight: true,
     features: [
       'All SMB features',
@@ -55,15 +40,16 @@ const TIERS = [
       'AI Hypothesis Engine',
       'Reports (PDF export)',
       'Organisational DNA',
+      'Priority support',
     ],
-    cta: 'Get Pricing',
+    cta: 'Request Pricing',
     ctaNote: 'Most popular tier',
   },
   {
     name: 'Enterprise',
-    price: '₹10L+',
+    price: '₹36L',
     unit: 'per year',
-    target: 'Unlimited endpoints · Custom contract',
+    target: 'Unlimited analysts · Unlimited endpoints',
     highlight: false,
     features: [
       'All Mid-Market features',
@@ -72,30 +58,49 @@ const TIERS = [
       'Distributed FusionEngine',
       'Multi-tenant isolation',
       'On-site installation support',
+      'Dedicated account manager',
     ],
     cta: 'Talk to Sales',
-    ctaNote: 'Government tier available',
+    ctaNote: 'Custom contract available',
+  },
+  {
+    name: 'Government',
+    price: '₹72L',
+    unit: 'per year',
+    target: 'Unlimited · SCIF mode · Air-gap ready',
+    highlight: false,
+    features: [
+      'All Enterprise features',
+      'SCIF-mode deployment',
+      'Full legal export package',
+      'Air-gap compatible',
+      'Court-admissible CoC',
+      'On-site installation',
+      'Classified network support',
+    ],
+    cta: 'Contact Us',
+    ctaNote: 'Defence & government pricing',
   },
 ]
 
 const BUDDI_BOX = [
   {
     name: 'BUDDI Box SMB',
-    cost: '₹1.8–2.5L',
+    cost: '₹3.5–4.5L',
     spec: 'Mini PC · 32GB RAM · RTX 4060',
     capacity: 'Up to 100 endpoints',
     desc: 'The fastest path to BUDDI for small businesses. Plug into your office switch. No IT team needed.',
   },
   {
     name: 'BUDDI Box Mid',
-    cost: '₹3–4L',
+    cost: '₹6–8L',
     spec: 'Mini PC · 64GB RAM · RTX 4070',
     capacity: 'Up to 500 endpoints',
     desc: 'Recommended for mid-market organisations. Handles high-frequency events without additional infrastructure.',
   },
   {
     name: 'BUDDI Box Pro',
-    cost: '₹5–7L',
+    cost: '₹10–14L',
     spec: 'Workstation · 128GB RAM · RTX 4090',
     capacity: 'Up to 2,000 endpoints',
     desc: 'For large enterprise and government deployments requiring maximum processing power.',
@@ -194,8 +199,8 @@ export default function PricingPage() {
           </div>
 
           <p className="text-center font-sans text-xs text-slate mt-8">
-            Government tier available — SCIF mode, full legal export, on-site installation.
-            Contact us for defence and government pricing.
+            All pricing is flat INR annual license. No per-GB billing. No per-endpoint fees above tier limits.
+            Contact us — pricing is by conversation, not checkout.
           </p>
         </div>
       </section>

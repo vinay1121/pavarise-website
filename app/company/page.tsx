@@ -41,7 +41,7 @@ const FOUNDERS = [
     name: 'Ramireddy Lingamdinne',
     role: 'Chief Executive Officer',
     roleColor: '#00D4FF',
-    photo: '/images/ramireddy-lingamdinne.jpg',
+    photo: '/images/ramireddy-lingamdinne.png',
     credentials: 'B.Tech CSE · 2024 · M.Tech ML & Deep Learning, NIT Punjab',
     focus: 'Operations · Negotiation · Commercial Strategy',
     bio: 'Leads all commercial and operational functions — client acquisition, team management, investor relations, and partnership development. Demonstrated under real institutional pressure: negotiated directly with faculty leadership to secure resources for his team when funding was cut — and delivered. That skill closes enterprise deals.',
@@ -52,7 +52,7 @@ const FOUNDERS = [
     name: 'Vinay Kumar Ongallu',
     role: 'Chairman & Managing Director',
     roleColor: '#C9A227',
-    photo: '/images/vinay-kumar-ongallu.jpg',
+    photo: '/images/vinay-kumar-ongallu.png',
     credentials: 'B.Tech CSE · 2024 · Sole Architect & Engineer — BUDDI v2.2',
     focus: 'Strategy · Architecture · Competitive Intelligence',
     bio: 'Conceived, designed, and built BUDDI entirely from first principles — 1,121 source files, 4-phase cognitive AI, 349/349 tests. No co-authors. No outsourcing. As Chairman and MD, sets the 3-year roadmap, guides the CEO on market positioning, monitors competitive threats, and builds strategic responses before problems become visible.',
@@ -308,7 +308,7 @@ export default function CompanyPage() {
             <Link href="/contact" className="btn-gold gap-2">
               Request a Demo <ArrowRight size={16} />
             </Link>
-            <a href="mailto:vinaykumarongallu@gmail.com" className="btn-outline gap-2">
+            <a href="mailto:team@pavarisethereal.com" className="btn-outline gap-2">
               Email the Team
             </a>
           </div>
